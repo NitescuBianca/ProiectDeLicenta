@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Home</string>
+    <string name="search">search</string>
+    <string name="register">Register</string>
+    <string name="loginButton">Login</string>
+    <string name="save">SAVE</string>
+    <string name="reset">RESET PASSWORD</string>
+    <string name="on">ON</string>
+    <string name="off">OFF</string>
+    <string name="forgotPass">Forgot Password?</string>
+</resources>

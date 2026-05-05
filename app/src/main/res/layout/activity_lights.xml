@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#5696FA"
+    tools:context=".activity_lights">
+    <RelativeLayout
+        android:id="@+id/rlHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+
+        <TextView
+
+            android:id="@+id/room1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/bec"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/input"
+            android:inputType="textEmailAddress"
+            android:padding="10dp"
+            android:text="Room 1"
+            android:textColor="#FFF"
+            android:textColorHint="#FFF" />
+
+
+        <ImageView
+            android:id="@+id/bec"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lights1" />
+
+
+        <TextView
+            android:id="@+id/room2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/room1"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="50dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/input"
+            android:padding="10dp"
+            android:text="Room 2"
+            android:textColor="#FFF"
+            android:textColorHint="#FFF" />
+
+
+    </RelativeLayout>
+
+</LinearLayout>
